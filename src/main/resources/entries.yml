@@ -1,0 +1,240 @@
+# Default RPG Codex entries across Monsters, Weapons/Relics, and Exploration.
+# Hand-authored entries replace any generated entries that share the same canonical key.
+
+entries:
+  # --- Monsters ---
+  zombie-walker:
+    key: MOB:VANILLA:ZOMBIE
+    kind: MOB
+    display-name: "Risen Walker"
+    icon: ZOMBIE_HEAD
+    category: monsters
+    type: UNDEAD
+    tier: D
+    tags: [monster, undead, overworld]
+    description:
+      - "Restless overworld undead found after dusk."
+      - "Defeat a Zombie to record this entry."
+
+  skeleton-marksman:
+    key: MOB:VANILLA:SKELETON
+    kind: MOB
+    display-name: "Bone Marksman"
+    icon: SKELETON_SKULL
+    category: monsters
+    type: UNDEAD
+    tier: D
+    tags: [monster, undead, ranged]
+    description:
+      - "Ranged undead archer haunting caves and night plains."
+      - "Defeat a Skeleton to record this entry."
+
+  creeper-stalker:
+    key: MOB:VANILLA:CREEPER
+    kind: MOB
+    display-name: "Powder Stalker"
+    icon: CREEPER_HEAD
+    category: monsters
+    type: CONSTRUCT
+    tier: C
+    tags: [monster, explosive, overworld]
+    description:
+      - "Silent volatile ambush predator."
+      - "Defeat a Creeper to record this entry."
+
+  enderman-shade:
+    key: MOB:VANILLA:ENDERMAN
+    kind: MOB
+    display-name: "Void Shade"
+    icon: ENDER_PEARL
+    category: monsters
+    type: VOID
+    tier: B
+    tags: [monster, void, end]
+    description:
+      - "Dimensional wanderer drawn to direct eye contact."
+      - "Defeat an Enderman to record this entry."
+
+  blaze-sentinel:
+    key: MOB:VANILLA:BLAZE
+    kind: MOB
+    display-name: "Cinder Sentinel"
+    icon: BLAZE_ROD
+    category: monsters
+    type: ELEMENTAL
+    tier: A
+    tags: [monster, fire, nether]
+    description:
+      - "Fiery fortress guardian forged in Nether flames."
+      - "Defeat a Blaze to record this entry."
+
+  warden-colossus:
+    key: MOB:VANILLA:WARDEN
+    kind: MOB
+    display-name: "Deep Dark Colossus"
+    icon: SCULK_SHRIEKER
+    category: monsters
+    type: BOSS
+    tier: S
+    tags: [monster, boss, deep-dark]
+    description:
+      - "Apex acoustic predator of the Ancient Cities."
+      - "Defeat a Warden to record this entry."
+
+  # --- Weapons and Relics ---
+  iron-greatsword:
+    key: ITEM:VANILLA:MINECRAFT:IRON_SWORD
+    kind: ITEM
+    display-name: "Vanguard Iron Blade"
+    icon: IRON_SWORD
+    category: weapons
+    type: SWORD
+    tier: D
+    tags: [weapon, sword, melee]
+    description:
+      - "Dependable forged steel blade for frontier expeditions."
+      - "Obtain an Iron Sword to record this entry."
+
+  diamond-blade:
+    key: ITEM:VANILLA:MINECRAFT:DIAMOND_SWORD
+    kind: ITEM
+    display-name: "Crystalline Saber"
+    icon: DIAMOND_SWORD
+    category: weapons
+    type: SWORD
+    tier: B
+    tags: [weapon, sword, melee]
+    description:
+      - "Tempered diamond edge prized by veteran dungeon explorers."
+      - "Obtain a Diamond Sword to record this entry."
+
+  netherite-warblade:
+    key: ITEM:VANILLA:MINECRAFT:NETHERITE_SWORD
+    kind: ITEM
+    display-name: "Obsidian Warblade"
+    icon: NETHERITE_SWORD
+    category: weapons
+    type: SWORD
+    tier: S
+    tags: [weapon, sword, melee, relic]
+    description:
+      - "Ancient debris alloy weapon tempered in Nether fire."
+      - "Obtain a Netherite Sword to record this entry."
+
+  trident-of-tides:
+    key: ITEM:VANILLA:MINECRAFT:TRIDENT
+    kind: ITEM
+    display-name: "Trident of the Tides"
+    icon: TRIDENT
+    category: weapons
+    type: POLEARM
+    tier: A
+    tags: [weapon, relic, ocean]
+    description:
+      - "Oceanic spear capable of piercing storms and sea beasts."
+      - "Obtain a Trident to record this entry."
+
+  mace-of-tremors:
+    key: ITEM:VANILLA:MINECRAFT:MACE
+    kind: ITEM
+    display-name: "Mace of Tremors"
+    icon: MACE
+    category: weapons
+    type: MACE
+    tier: S
+    tags: [weapon, relic, trial]
+    description:
+      - "Heavy kinetic warhammer assembled from a Trial Chamber core."
+      - "Obtain a Mace to record this entry."
+
+  totem-of-undying:
+    key: ITEM:VANILLA:MINECRAFT:TOTEM_OF_UNDYING
+    kind: ITEM
+    display-name: "Aegis Totem"
+    icon: TOTEM_OF_UNDYING
+    category: weapons
+    type: RELIC
+    tier: A
+    tags: [relic, charm, survival]
+    description:
+      - "Golden idol that wards off fatal blows."
+      - "Obtain a Totem of Undying to record this entry."
+
+  # --- Biomes and Exploration ---
+  trail-compass:
+    key: ITEM:VANILLA:MINECRAFT:COMPASS
+    kind: ITEM
+    display-name: "Wayfinder Compass"
+    icon: COMPASS
+    category: exploration
+    type: TOOL
+    tier: D
+    tags: [exploration, biome, overworld]
+    description:
+      - "Standard navigation instrument for charting new biomes."
+      - "Obtain a Compass to record this entry."
+
+  echo-shard-relic:
+    key: ITEM:VANILLA:MINECRAFT:ECHO_SHARD
+    kind: ITEM
+    display-name: "Resonant Echo Shard"
+    icon: ECHO_SHARD
+    category: exploration
+    type: ARTIFACT
+    tier: B
+    tags: [exploration, biome, deep-dark]
+    description:
+      - "Crystalline fragment recovered from Deep Dark chests."
+      - "Obtain an Echo Shard to record this entry."
+
+  heart-of-the-sea:
+    key: ITEM:VANILLA:MINECRAFT:HEART_OF_THE_SEA
+    kind: ITEM
+    display-name: "Heart of the Abyss"
+    icon: HEART_OF_THE_SEA
+    category: exploration
+    type: ARTIFACT
+    tier: A
+    tags: [exploration, biome, ocean]
+    description:
+      - "Buried maritime core hidden along ocean coastlines."
+      - "Obtain a Heart of the Sea to record this entry."
+
+  nether-star-crest:
+    key: ITEM:VANILLA:MINECRAFT:NETHER_STAR
+    kind: ITEM
+    display-name: "Withered Star Crest"
+    icon: NETHER_STAR
+    category: exploration
+    type: ARTIFACT
+    tier: S
+    tags: [exploration, biome, nether]
+    description:
+      - "Radiant catalyst claimed from defeating the Wither."
+      - "Obtain a Nether Star to record this entry."
+
+  heavy-core-relic:
+    key: ITEM:VANILLA:MINECRAFT:HEAVY_CORE
+    kind: ITEM
+    display-name: "Trial Vault Core"
+    icon: HEAVY_CORE
+    category: exploration
+    type: ARTIFACT
+    tier: S
+    tags: [exploration, biome, trial]
+    description:
+      - "Dense metallic core unlocked from ominous Trial Vaults."
+      - "Obtain a Heavy Core to record this entry."
+
+  dragon-egg-artifact:
+    key: ITEM:VANILLA:MINECRAFT:DRAGON_EGG
+    kind: ITEM
+    display-name: "End Sovereign Egg"
+    icon: DRAGON_EGG
+    category: exploration
+    type: ARTIFACT
+    tier: S
+    tags: [exploration, biome, end]
+    description:
+      - "Trophy of the End island frontier."
+      - "Obtain a Dragon Egg to record this entry."

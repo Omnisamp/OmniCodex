@@ -1,0 +1,37 @@
+name: OmniCodex
+version: "${version}"
+main: com.omni.codex.OmniCodexPlugin
+api-version: "1.21"
+folia-supported: true
+authors: [SalyVn]
+description: "RPG collection codex with unique discovery tracking, bundles, milestones, reward inbox, and optional MMOItems/MythicMobs hooks."
+website: https://github.com/SalyyS1/OmniCodex
+libraries:
+  - "org.xerial:sqlite-jdbc:3.45.3.0"
+softdepend: [MMOItems, MythicLib, MythicMobs, PlaceholderAPI, Vault, OmniDungeon, SLSilentMobs]
+commands:
+  omnicodex:
+    description: Open the OmniCodex library
+    aliases: [codex, oc]
+    permission: omnicodex.use
+permissions:
+  omnicodex.use:
+    default: true
+  omnicodex.claim:
+    default: true
+  omnicodex.view.others:
+    default: op
+  omnicodex.admin:
+    default: op
+  omnicodex.admin.reload:
+    default: op
+  omnicodex.admin.validate:
+    default: op
+  omnicodex.admin.grant:
+    default: op
+  omnicodex.admin.reset:
+    default: op
+  omnicodex.admin.debug:
+    default: op
+  omnicodex.admin.sync:
+    default: op

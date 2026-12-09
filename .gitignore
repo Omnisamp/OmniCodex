@@ -1,0 +1,9 @@
+.gradle/
+build/
+target/
+*.iml
+.idea/
+.claude/
+*.log
+.DS_Store
+dist/

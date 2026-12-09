@@ -1,0 +1,15 @@
+# OmniCodex tracks unique discoveries. Duplicate pickups or kills do not inflate progress.
+database-file: data/codex.db
+creative-observe: false
+unknown-entry-mode: SILHOUETTE
+inventory-scan-debounce-millis: 250
+death-dedupe-ttl-millis: 5000
+max-loading-observations: 128
+shutdown-timeout-seconds: 10
+debug: false
+
+# Asynchronous update checker (queries Modrinth, with optional SpigotMC fallback).
+update-checker:
+  enabled: true
+  modrinth-project-id: "omnicodex"
+  spigot-resource-id: 0

@@ -1,0 +1,68 @@
+# Curated RPG bundles across Monsters, Weapons/Relics, and Exploration.
+bundles:
+  bestiary-vanguard:
+    display-name: "Bestiary Vanguard"
+    category: monsters
+    completion: THRESHOLD
+    threshold: 4
+    selector:
+      all:
+        - field: kind
+          equals: MOB
+        - field: category
+          equals: monsters
+    rewards:
+      - id: emeralds
+        type: VANILLA_ITEM
+        material: EMERALD
+        amount: 8
+      - id: notice
+        type: MESSAGE
+        value: "&aCompleted Bestiary Vanguard bundle! Claimed 8 Emeralds."
+      - id: chime
+        type: SOUND
+        value: ENTITY_PLAYER_LEVELUP
+
+  armory-relics:
+    display-name: "Armory of Relics"
+    category: weapons
+    completion: THRESHOLD
+    threshold: 4
+    selector:
+      all:
+        - field: kind
+          equals: ITEM
+        - field: category
+          equals: weapons
+    rewards:
+      - id: diamonds
+        type: VANILLA_ITEM
+        material: DIAMOND
+        amount: 4
+      - id: notice
+        type: MESSAGE
+        value: "&6Completed Armory of Relics bundle! Claimed 4 Diamonds."
+      - id: chime
+        type: SOUND
+        value: ENTITY_PLAYER_LEVELUP
+
+  explorers-atlas:
+    display-name: "Explorer's Atlas"
+    category: exploration
+    completion: THRESHOLD
+    threshold: 4
+    selector:
+      all:
+        - field: category
+          equals: exploration
+    rewards:
+      - id: apples
+        type: VANILLA_ITEM
+        material: GOLDEN_APPLE
+        amount: 4
+      - id: notice
+        type: MESSAGE
+        value: "&bCompleted Explorer's Atlas bundle! Claimed 4 Golden Apples."
+      - id: chime
+        type: SOUND
+        value: ENTITY_PLAYER_LEVELUP

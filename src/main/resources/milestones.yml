@@ -1,0 +1,66 @@
+# Global and kind-scoped progression milestones.
+milestones:
+  first-steps:
+    scope: ALL
+    threshold: 3
+    display-name: "Novice Archivist"
+    rewards:
+      - id: emeralds
+        type: VANILLA_ITEM
+        material: EMERALD
+        amount: 4
+      - id: notice
+        type: MESSAGE
+        value: "&aMilestone unlocked: Novice Archivist (3 discoveries)!"
+
+  field-archivist:
+    scope: ALL
+    threshold: 8
+    display-name: "Field Archivist"
+    rewards:
+      - id: diamonds
+        type: VANILLA_ITEM
+        material: DIAMOND
+        amount: 3
+      - id: notice
+        type: MESSAGE
+        value: "&6Milestone unlocked: Field Archivist (8 discoveries)!"
+
+  grand-chronicler:
+    scope: ALL
+    threshold: 15
+    display-name: "Grand Chronicler"
+    rewards:
+      - id: ingot
+        type: VANILLA_ITEM
+        material: NETHERITE_INGOT
+        amount: 1
+      - id: notice
+        type: MESSAGE
+        value: "&dMilestone unlocked: Grand Chronicler (15 discoveries)!"
+
+  monster-hunter:
+    scope: MOB
+    threshold: 4
+    display-name: "Monster Hunter"
+    rewards:
+      - id: bottles
+        type: VANILLA_ITEM
+        material: EXPERIENCE_BOTTLE
+        amount: 16
+      - id: notice
+        type: MESSAGE
+        value: "&eMilestone unlocked: Monster Hunter (4 monsters)!"
+
+  relic-collector:
+    scope: ITEM
+    threshold: 4
+    display-name: "Relic Collector"
+    rewards:
+      - id: apples
+        type: VANILLA_ITEM
+        material: GOLDEN_APPLE
+        amount: 2
+      - id: notice
+        type: MESSAGE
+        value: "&bMilestone unlocked: Relic Collector (4 items)!"
